@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "command(regex:git( .*)?)",
+      "command(regex:python3( .*)?)"
+    ]
+  }
+}
